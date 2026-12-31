@@ -450,6 +450,40 @@ img{display:block;max-width:100%}
 @media (max-width:520px){.kap dl{grid-template-columns:1fr 1fr;justify-content:stretch}.ksite .kview{aspect-ratio:1.25}.ksite .kcta{position:static;border-radius:0;justify-content:center;background:#f3e9d6;color:#15100a}.kad .kcta{left:12px;bottom:12px;font-size:14px;padding:0 17px}}
 a.zoomc{cursor:pointer}
 @media (max-width:900px){.kap{grid-template-columns:1fr}.kfilm{min-height:0;aspect-ratio:16/9}}
+
+/* ---- v12: event tickets ---- */
+.events{padding:0 0 clamp(80px,10vw,150px)}
+.wt{--n:14px;position:relative;display:grid;grid-template-columns:1.62fr 1fr;background:#fff;border-radius:22px;overflow:hidden;filter:drop-shadow(0 18px 30px rgba(10,13,31,.1))}
+.wt+.wt{margin-top:26px}
+.wt.flip{grid-template-columns:1fr 1.62fr}.wt.flip .wtp{order:2}
+.wtp{position:relative;margin:0;min-height:430px;overflow:hidden;background:var(--ink)}
+.wtp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.2s var(--ease)}
+.wt:hover .wtp:not(.trio)>img{transform:scale(1.03)}
+.wtp.trio{display:grid;height:540px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.9fr) minmax(0,1fr);gap:4px;background:#fff}
+.wtp.trio>img{position:relative;inset:auto;min-height:0}.wtp.trio>img:first-child{grid-column:1/3;object-position:50% 100%}
+.wts .wtd{background:var(--lime);color:var(--ink);padding:5px 10px}
+.wts{position:relative;display:flex;flex-direction:column;padding:28px 28px 26px}
+.wts::before{content:"";position:absolute;z-index:3;top:14px;bottom:14px;left:-1px;border-left:2px dashed #cfd3e4}
+.wt.flip .wts::before{left:auto;right:-1px}
+.wt::before,.wt::after{content:"";position:absolute;z-index:4;width:28px;height:28px;border-radius:50%;background:var(--paper);left:61.832%;margin-left:-14px}
+.wt::before{top:-14px}.wt::after{bottom:-14px}
+.wt.flip::before,.wt.flip::after{left:38.168%}
+.wts .top2{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.wts .typ{background:var(--ink);color:#fff;padding:5px 10px}.wts .typ.p{background:var(--cobalt)}
+.wts h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(38px,3.7vw,54px);line-height:.95;margin:20px 0 14px;text-transform:uppercase;color:var(--ink)}
+.wts p{margin:0;font-size:15.5px;line-height:1.55;color:#2c3150}.wts p b{color:var(--ink)}
+.wts dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px;margin:auto 0 0;padding-top:22px}
+.wts dt{font-size:clamp(23px,2.1vw,30px);white-space:nowrap;font-weight:900;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+.wts dd{margin:5px 0 0;font-size:12.5px;line-height:1.35;color:#4a4f6b;max-width:104px}
+.wtl{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;min-height:44px;margin-top:22px;padding:0 18px;border-radius:99px;background:var(--ink);color:#fff;font-size:14.5px;font-weight:700;transition:background .2s}
+.wtl svg{width:13px;height:13px}.wtl:hover{background:var(--cobalt)}
+.wtn{margin:20px 0 0;font-size:13px;color:#4a4f6b}
+@media (max-width:900px){
+  .wt,.wt.flip{grid-template-columns:1fr}.wt.flip .wtp{order:0}
+  .wtp{min-height:0;aspect-ratio:16/10}.wtp.trio{height:auto;aspect-ratio:1/1;grid-template-rows:minmax(0,1.7fr) minmax(0,1fr)}
+  .wt::before,.wt::after,.wts::before{display:none}
+  .wts{padding:24px 20px 24px}.wts dt{font-size:clamp(20px,6.2vw,28px)}.wts dl{gap:12px}.wts .typ,.wts .wtd{padding:5px 8px}
+}
 </style>
 </head>
 <body>
@@ -462,6 +496,7 @@ a.zoomc{cursor:pointer}
       <a class="tag brand" href="#top" aria-label="Darshan Vaja, home" style="padding:0;background:none;box-shadow:none"><b>DV</b></a>
       <a class="tag" href="#reels">Results</a>
       <a class="tag" href="#work">Work</a>
+      <a class="tag" href="#events">Events</a>
       <a class="tag" href="#pages">Content</a>
       <a class="tag" href="#contact">Contact</a>
     </div>
@@ -556,6 +591,36 @@ a.zoomc{cursor:pointer}
   </article></div>
 </section>
 
+<section class="paper events" id="events">
+  <div class="wrap">
+    <div class="sechead rv">
+      <h2>Two events,<br>13 days apart<span class="note">all hands on deck</span></h2>
+      <p>December 2026 at IIM Jammu. What I handled comes first, then what the day added up to.</p>
+    </div>
+    <article class="wt rv" aria-labelledby="ev1">
+      <figure class="wtp"><img loading="lazy" src="ev-summit.webp" alt="The E-Summit 2026 student team on stage at IIM Jammu under the Innovation Day 2.0 x E-Summit’26 screen"></figure>
+      <div class="wts">
+        <div class="top2"><span class="typ">PR HEAD</span><span class="wtd">14 DEC 2026</span></div>
+        <h3 id="ev1">E-Summit 2026</h3>
+        <p>Led sponsorship outreach and closed <b>5 of 50+ brand leads</b>, including ICICI Bank and DST NIDHI. Ran the EDC page through the summit.</p>
+        <dl><div><dt>₹1.38L+</dt><dd>prize pool</dd></div><div><dt>81</dt><dd>Youth Parliament delegates</dd></div><div><dt>580</dt><dd>votes at the flea market</dd></div></dl>
+        <a class="wtl" href="https://esummit.edciimjammu.com/" target="_blank" rel="noopener">See the summit site <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg></a>
+      </div>
+    </article>
+    <article class="wt flip rv" aria-labelledby="ev2">
+      <figure class="wtp trio"><img loading="lazy" src="ev-devfest.webp" alt="The DevFest Jammu 2026 volunteer team on stage behind large GDG letters"><img loading="lazy" src="ev-gate.webp" alt="DevFest entrance gate at IIM Jammu"><img loading="lazy" src="ev-hack.webp" alt="Teams working in the Build for Jammu hackathon hall"></figure>
+      <div class="wts">
+        <div class="top2"><span class="typ p">PROMOTIONS LEAD</span><span class="wtd">27 DEC 2026</span></div>
+        <h3 id="ev2">Google DevFest Jammu</h3>
+        <p>Led <b>promotions, registrations and social media</b> for EDC, then handled swag, the crowd and the junior team on the day.</p>
+        <dl><div><dt>550</dt><dd>participants</dd></div><div><dt>70</dt><dd>hackathon contestants</dd></div><div><dt>6</dt><dd>Google Developer Experts</dd></div></dl>
+        <a class="wtl" href="https://devfest.gdgjammu.com/" target="_blank" rel="noopener">See the DevFest site <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5"/></svg></a>
+      </div>
+    </article>
+    <p class="wtn">E-Summit is organised by EDC, IIM Jammu. DevFest Jammu is organised by GDG Jammu, in collaboration with EDC.</p>
+  </div>
+</section>
+
 <section class="pages sec" id="pages">
   <div class="wrap">
     <div class="sechead rv" style="color:#fff">
@@ -586,6 +651,7 @@ a.zoomc{cursor:pointer}
           <div><strong>1st</strong><span><b>Ad Makers 2026</b>, IIM Jammu, with a Fevicol ad that went on to 45.7K views</span></div>
           <div><strong>1st</strong><span><b>Cracking Beverage Market: Chewy Bites Edition</b>, with a market-entry roadmap for Chival Foods and Beverages <button type="button" class="certl" data-cert="Chewy Bites">View certificate</button></span></div>
           <div><strong>1st</strong><span>Anvesh 2024 Quiz, GLS University</span></div>
+          <div><strong>Final</strong><span><b>Bottoms Up 5.0</b> by Thoucentric, IT &amp; AI Services Strategy: pitched a $5-6M B2B banking scale-up plan</span></div>
           <div><strong>3rd</strong><span>of 10+ teams, IIM Jammu’s National Unity Day 2025 debate</span></div>
         </div>
         <div class="minih" style="margin-top:26px">Published writing</div>
@@ -604,7 +670,7 @@ a.zoomc{cursor:pointer}
           <div><strong>8h</strong><span><b>Bloomberg Finance Fundamentals</b>: portfolio basics and risk-reward analysis</span></div>
         </div>
       </div>
-      <div class="rc c7 rv"><div class="minih">Skills</div><div class="chips"><span>AI video generation</span><span>AI-driven automation</span><span>Vibe coding</span><span>Social media marketing</span><span>Content creation</span><span>Brand &amp; content strategy</span><span>Video editing</span><span>Graphic design (Canva)</span><span>Growth analytics</span><span>Business research</span><span>Outreach &amp; partnerships</span><span>Power BI</span></div></div>
+      <div class="rc c7 rv"><div class="minih">Skills</div><div class="chips"><span>AI video generation</span><span>AI-driven automation</span><span>AI orchestration</span><span>Vibe coding</span><span>Social media marketing</span><span>Content creation</span><span>Brand &amp; content strategy</span><span>Video editing</span><span>Graphic design (Canva)</span><span>Growth analytics</span><span>Business research</span><span>Outreach &amp; partnerships</span><span>Power BI</span></div></div>
       <div class="rc c5 rv"><div class="minih">Education</div>
         <div class="edu" style="grid-template-columns:1fr 1fr">
           <div><div class="y">2025–27</div><h5>MBA</h5><p>IIM Jammu</p><b>Marketing</b></div>
@@ -652,13 +718,15 @@ const REELS = [
 const TICKETS = [
   {typ:'Internship', t:'Open Wings Foundation', sub:'Marketing Intern · Summer internship', rows:[['WHEN','Apr – Jun 2026'],['LENGTH','2 months']], pts:['Grew Instagram from <b>2K to 15K+</b> with content themes and posting times.','Raised <b>₹15,111 (100.74% of target)</b> from <b>66 donors</b> across India and Germany.','Analysed 66 donations across 12 payment channels: Google Pay 66.49%, UPI 96.68%.','Built a <b>2-agent, 27-node</b> automation on the Claude API for donor thank-yous, certificates and updates.'], kpi:'15K+', kl:'followers, from 2K', img:'t-ow.webp', pos:'50% 40%', alt:'Open Wings Foundation post marking 20K followers'},
   {typ:'Internship', t:'IMS', sub:'Marketing Intern · “700 Days to CAT”', rows:[['WHEN','Jan – Feb 2024'],['RANK','Top 5 of 50']], pts:['Ranked <b>top 5 of 50 interns</b> on campaign performance.','Drove <b>1,000+ sign-ups</b> and 600+ attendees from college outreach.','Produced and directed 2 reels with <b>41.5K+ organic views</b>; outreach in 8+ colleges.'], kpi:'1,000+', kl:'sign-ups', bars:[['Sign-ups','1,000+',100],['Attendees','600+',60]]},
-  {typ:'Campus role', t:'EDC, IIM Jammu', sub:'Coordinator · Entrepreneurship Development Cell', rows:[['WHEN','MBA, 2025 – 27'],['PAGE','@edc_iimjammu']], pts:['Run EDC’s Instagram: <b>130K views in 30 days</b> from Canva creatives and reels.','Led <b>E-Summit 2026</b> sponsorship outreach and closed <b>5 of 50+</b> leads, including ICICI Bank and DST NIDHI.','Secured 3 speakers from Vedanta, Madmix and Udhyam for <b>TEDx IIM Jammu</b>, with DD News coverage.','Helped launch the Youth Parliament: <b>220+ participants</b> across 2 editions.'], kpi:'130K', kl:'views in 30 days', img:'t-tedx.webp', pos:'50% 66%', alt:'TEDx IIM Jammu 2026 poster with its three featured speakers'},
+  {typ:'Campus role', t:'EDC, IIM Jammu', sub:'Coordinator · PR Head, E-Summit 2026', rows:[['WHEN','MBA, 2025 – 27'],['PAGE','@edc_iimjammu']], pts:['Run EDC’s Instagram (4,000+ followers): <b>130K views in 30 days</b> from Canva creatives and reels.','Led <b>E-Summit 2026</b> sponsorship outreach and closed <b>5 of 50+</b> leads, including ICICI Bank and DST NIDHI.','Secured 3 speakers from Vedanta, Madmix and Udhyam for <b>TEDx IIM Jammu</b>, with DD News coverage.','Helped launch the Youth Parliament: <b>220+ participants</b> across 2 editions.'], kpi:'130K', kl:'views in 30 days', img:'t-tedx.webp', pos:'50% 66%', alt:'TEDx IIM Jammu 2026 poster with its three featured speakers'},
+  {typ:'Campus role', t:'DevFest Jammu', sub:'Google DevFest 2026 · With GDG Jammu', rows:[['WHEN','27 December 2026'],['WHERE','IIM Jammu']], pts:['Led <b>promotions, registrations and social media</b> for the event through EDC.','Handled swag, the student crowd and the junior team on the day.','The day drew about <b>550 participants</b>, with a 4-hour hackathon.'], kpi:'550', kl:'participants at the event', img:'t-devfest.webp', link:'https://www.dailyexcelsior.com/gdg-jammu-organises-devfest-2026-at-iim-jammu-draws-550-participants/', ll:'Read the news report', pos:'50% 50%', alt:'DevFest Jammu entrance gate at IIM Jammu, 27 December 2026'},
   {typ:'Campus role', t:'Empyrean', sub:'Member · IIM Jammu’s annual fest', rows:[['WHEN','MBA, 2025 – 27'],['WORK','Digital + on-ground']], pts:['Fest reels peaked at <b>254K views</b>.','Drove digital and offline marketing for the fest.','Ran on-ground promotional campaigns across campus.'], kpi:'254K', kl:'peak reel views', img:'t-fest.webp', pos:'50% 40%', alt:'Frame from the 254K-view Empyrean reel'},
   {typ:'Competition', p:1, t:'STRAITS 2026', sub:'IIMA Dubai · International crisis-management case', rows:[['RESULT','4th of 4,500+ teams'],['WHEN','2026']], pts:['Finished <b>4th among 4,500+ teams</b> and made the Top 10 finalists.','Built the whole strategy remotely, as a team of three in three cities.'], kpi:'4th', kl:'of 4,500+ teams', img:'t-cert.webp', cert:'STRAITS 2026 certificate', fit:'#fff', pos:'50% 50%', alt:'STRAITS 2026 certificate of achievement in the name of Darshan Vaja'},
   {typ:'Competition', p:1, t:'Ad Makers 2026', sub:'Vyaparika, IIM Jammu · Brand: Fevicol', rows:[['RESULT','Winner'],['WHEN','September 2026']], pts:['Won <b>1st place</b> with a Fevicol ad made by a team of two.','The ad then reached <b>45.7K views</b> on Instagram.'], kpi:'1st', kl:'place', img:'t-fev.webp', pos:'50% 50%', alt:'Darshan and his teammate in the winning Fevicol ad'},
   {typ:'Competition', p:1, t:'Chewy Bites', sub:'Cracking Beverage Market · Chival Foods', rows:[['RESULT','Winner'],['WHEN','January 2026']], pts:['Won with a <b>market-entry GTM roadmap</b> for Chival Foods and Beverages.'], kpi:'1st', kl:'place', img:'t-chewy.webp', cert:'Chewy Bites winner certificate', fit:'#e6ecee', pos:'50% 50%', alt:'Certificate of recognition naming Vaja Darshan Hiteshkumar as winner of Cracking Beverage Market: Chewy Bites Edition, dated 15 January 2026'},
+  {typ:'Competition', p:1, t:'Bottoms Up 5.0', sub:'Thoucentric · IT & AI Services Strategy', rows:[['RESULT','Finalist'],['WHEN','August – October 2026']], pts:['Cleared <b>2 rounds</b> to reach the final boardroom pitch, as a team of three.','Pitched a <b>$5-6M, 24-month</b> stage-gated plan to scale a B2B banking product.','Presented to industry experts and practice leads.'], kpi:'Finalist', kl:'boardroom round', bars:[['Round 1','Cleared',34],['Round 2','Cleared',67],['Final','Pitched to the panel',100]]},
   {typ:'Project', p:1, t:'Kapila', sub:'Launching a Kala Namak rice brand online', rows:[['TYPE','Digital marketing, FMCG'],['WHEN','December 2026']], pts:['Built a <b>live brand website</b> for five rice variants, with recipes, sourced facts and a sample form.','Planned the launch on SOSTAC: store buyers on LinkedIn, home cooks on Google.','Created Search, Display, YouTube and LinkedIn ads as previews, on a <b>₹0 budget</b>.'], kpi:'Live', kl:'at kapila.isroot.in', img:'k-packs.webp', link:'https://kapila.isroot.in/', ll:'Open the live site', pos:'50% 50%', alt:'Four Kapila rice packs: Brown, Classic, Royal and Instant'},
-  {typ:'Project', p:1, t:'Perceptron', sub:'Forest-fire waste into clean fuel', rows:[['YEAR 1','₹212.5L projected revenue'],['MARGIN','21% EBITDA, 3.7-year payback']], pts:['<b>Hult Prize finalist</b> at IIM Jammu, February 2026.','A venture plan to press fallen pine needles into bio-coal for brick kilns, <b>15 to 20% below</b> coal prices.','Hub-and-spoke model planned around <b>350+ jobs</b>, mostly for women’s self-help groups.'], kpi:'350+', kl:'jobs in the plan', bars:[['Imported coal, per tonne','₹10,000 to 15,000',100],['Our bio-coal, per tonne','₹8,500',57]]},
+  {typ:'Project', p:1, t:'Perceptron', sub:'Forest-fire waste into clean fuel', rows:[['YEAR 1','₹212.5L projected revenue'],['MARGIN','29% EBITDA, 3-year payback']], pts:['<b>Hult Prize finalist</b> at IIM Jammu, February 2026.','A Conquest 2026 venture plan to press fallen pine needles into bio-coal for brick kilns, <b>15 to 20% below</b> coal prices.','Hub-and-spoke model planned around <b>350+ jobs</b>, mostly for women’s self-help groups.'], kpi:'350+', kl:'jobs in the plan', bars:[['Imported coal, per tonne','₹10,000 to 15,000',100],['Our bio-coal, per tonne','₹8,500',57]]},
   {typ:'Project', p:1, t:'Mateya', sub:'Go-to-market for yerba mate in India', rows:[['TYPE','GTM strategy, beverages'],['RESEARCH','50+ consumers']], pts:['GTM strategy for a yerba mate launch in India’s <b>$300M+</b> alternative drinks market.','Three product tiers: everyday, premium and functional, matched to <b>three buyer personas</b>.','Positioned as fizz-free energy without the crash, against energy drinks and iced teas.'], kpi:'$300M+', kl:'market sized', img:'t-mat.webp', pos:'50% 50%', alt:'Mateya yerba mate cans in peach, lemon and original'}
 ];
 const ARROW = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10L10 4M5 4h5v5"/></svg>';
