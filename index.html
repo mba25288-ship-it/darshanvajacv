@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Darshan Vaja · Marketing MBA</title>
-<meta name="description" content="Darshan Vaja, second-year marketing MBA at IIM Jammu (2025-27). Marketing, FMCG, brand and growth. Joining full-time from April 2027.">
 <link rel="canonical" href="https://vaja-cv.isroot.in/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:url" content="https://vaja-cv.isroot.in/">
 <meta property="og:title" content="Darshan Vaja · Marketing MBA, IIM Jammu"><meta property="og:description" content="Marketing, FMCG, brand and growth. Reels with 254K views, a page grown from 2K to 15K+, and a live FMCG brand project.">
 <meta property="og:image" content="https://vaja-cv.isroot.in/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Darshan Vaja, second-year marketing MBA at IIM Jammu (2025-27). Marketing, FMCG, brand and growth. Joining full-time from April 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..900&family=Caveat+Brush&family=Anton&display=swap" rel="stylesheet">
@@ -484,6 +484,68 @@ a.zoomc{cursor:pointer}
   .wt::before,.wt::after,.wts::before{display:none}
   .wts{padding:24px 20px 24px}.wts dt{font-size:clamp(20px,6.2vw,28px)}.wts dl{gap:12px}.wts .typ,.wts .wtd{padding:5px 8px}
 }
+
+/* ---- v12: tickets travel sideways as the page scrolls ---- */
+#work{padding-top:0}
+.hz{position:relative}
+.hzpin{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:8px}
+.hzhead{width:100%;box-sizing:border-box}
+.hztop{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:clamp(8px,2.2svh,26px)}
+.hztop h2{margin:0;font-size:clamp(28px,min(6vw,8.6svh),92px);line-height:.92;letter-spacing:-.055em;font-weight:900}
+.hztop h2 .note{font-family:"Caveat Brush";font-weight:400;letter-spacing:0;font-size:.42em;color:var(--cobalt);display:inline-block;transform:rotate(-6deg) translateY(-.6em);margin-left:.3em}
+.hzside{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.hzside p{margin:0;max-width:330px;font-size:15px;line-height:1.5;color:#4a4f6b}
+.hzbar{display:flex;align-items:center;gap:22px}
+.hzbar .jump{margin:0;flex:none}
+.prog{flex:1;height:4px;border-radius:9px;background:#dcdfeb;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--cobalt);transform-origin:0 50%;transform:scaleX(0)}
+.track{--k:1;overflow:hidden;scroll-snap-type:none;scroll-behavior:auto;touch-action:pan-y;padding-top:14px;padding-bottom:18px;user-select:none}
+.track .tk{width:min(var(--cardw,420px),84vw);height:var(--cardh,640px);box-sizing:border-box;overflow:hidden;padding:calc(24px*var(--k)) calc(26px*var(--k)) calc(20px*var(--k))}
+.track .tk>*{flex-shrink:0}
+.track .tk h3{font-size:calc(40px*var(--k));margin:calc(14px*var(--k)) 0 5px}
+.track .tk .sub{font-size:calc(14px*var(--k))}
+.track .tk .rows{margin-top:calc(12px*var(--k))}
+.track .tk .rows div{font-size:calc(12.5px*var(--k));padding:calc(6px*var(--k)) 0 calc(4px*var(--k))}
+.track .tk ul{margin-top:calc(14px*var(--k));padding-top:calc(14px*var(--k));gap:calc(8px*var(--k))}
+.track .tk li{font-size:calc(14.5px*var(--k));line-height:1.45}
+.track .tk .ev{flex:1 1 0;min-height:calc(112px*var(--k));margin-top:calc(14px*var(--k))}
+.track .tk .kpi{margin-top:auto;padding-top:calc(14px*var(--k))}
+.track .tk .kpi strong{font-size:calc(46px*var(--k))}
+.track .tk .viz{gap:calc(14px*var(--k));padding:12px 18px}
+.track .tk.noimg figure.ev{display:none}
+.track .tk.noimg .ev.viz{min-height:0;flex:0 0 auto;gap:8px;padding:8px 14px}
+.track .tk .ev.whole img{object-fit:contain}
+.track .tk .ev.whole img.bk{object-fit:cover;filter:blur(18px) brightness(.9);transform:scale(1.2);opacity:.55}
+.track .tk .ev.trio{display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 50% 100%,#c9d3ff,#eceef8 70%)}
+.track .tk .ev.trio img{position:absolute;inset:auto;top:8%;height:78%;width:auto;max-width:38%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;border:3px solid #fff;box-shadow:0 12px 24px rgba(10,13,31,.22)}
+.track .tk .ev.trio img:nth-of-type(1){left:13%;transform:rotate(-8deg)}
+.track .tk .ev.trio img:nth-of-type(2){left:50%;transform:translateX(-50%);z-index:2;top:5%}
+.track .tk .ev.trio img:nth-of-type(3){right:13%;transform:rotate(8deg)}
+.track .tk .ev.trio figcaption{position:absolute;left:0;right:0;bottom:2.5%;text-align:center;font-size:11px;font-weight:700;color:#3a4064;z-index:3}
+@media (max-width:760px){
+  .hztop h2{font-size:clamp(26px,8.4vw,44px)}
+  .hztop h2 br{display:none}
+  .hzside{display:none}
+  .hzbar{flex-direction:column;align-items:stretch;gap:8px}
+  .hzbar .jump{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px}
+  .hzbar .jump button{flex:none;min-height:36px;padding:0 11px;font-size:12.5px;gap:5px}
+  .prog{flex:none}
+  .track{gap:14px}
+  .track .tk{width:min(420px,86vw)}
+}
+@media (max-width:1000px) and (min-width:761px){.hzside p{display:none}}
+@media (max-height:880px){.hzside p{display:none}.hztop h2 br{display:none}.ctrl button{width:44px;height:44px}}
+@media (orientation:landscape) and (max-height:520px){
+  .hztop{margin-bottom:6px}.hztop h2{font-size:26px}.hzside{display:none}
+  .hzbar .jump button{min-height:30px;font-size:12px}
+  .track{padding-top:8px;padding-bottom:8px}
+  .track .tk{width:min(720px,86vw);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);grid-template-rows:auto auto auto auto 1fr;column-gap:22px;align-content:start}
+  .track .tk .top2{grid-column:1/-1}
+  .track .tk h3,.track .tk .sub,.track .tk .rows,.track .tk .kpi{grid-column:1}
+  .track .tk ul{grid-column:2;grid-row:2/6;border-top:0;padding-top:0;align-content:start}
+  .track .tk .kpi{grid-row:5;align-self:end}
+  .track .tk .ev{display:none!important}
+}
 </style>
 </head>
 <body>
@@ -494,10 +556,10 @@ a.zoomc{cursor:pointer}
   <nav class="top" aria-label="Primary">
     <div class="navtags">
       <a class="tag brand" href="#top" aria-label="Darshan Vaja, home" style="padding:0;background:none;box-shadow:none"><b>DV</b></a>
-      <a class="tag" href="#reels">Results</a>
       <a class="tag" href="#work">Work</a>
       <a class="tag" href="#events">Events</a>
       <a class="tag" href="#pages">Content</a>
+      <a class="tag" href="#reels">Results</a>
       <a class="tag" href="#contact">Contact</a>
     </div>
     <span class="tag keep"><span class="dot" aria-hidden="true"></span>Joining April 2027</span>
@@ -531,7 +593,7 @@ a.zoomc{cursor:pointer}
 
   <div class="intro">
     <p>Second-year marketing MBA at IIM Jammu. I grow pages, run campaigns people show up for, and build go-to-market plans on real research.</p>
-    <div class="ctas"><a class="tag lime" href="#reels">See the results <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 2v10M3 8l4 4 4-4"/></svg></a><a class="tag" href="#contact">Get in touch</a></div>
+    <div class="ctas"><a class="tag lime" href="#work">See the work <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 2v10M3 8l4 4 4-4"/></svg></a><a class="tag" href="#contact">Get in touch</a></div>
   </div>
   <div class="facts" aria-label="Quick facts">
     <div class="fact"><b>4th / 4,500+</b><span>STRAITS 2026, IIMA Dubai</span></div>
@@ -539,37 +601,17 @@ a.zoomc{cursor:pointer}
   </div>
 </header>
 
-<section class="reels" id="reels" aria-label="Results, shown as reels">
-  <div class="pin">
-    <div class="rl-left">
-      <h2>Every result<br>is a <em>reel.</em></h2>
-      <p>Five results, each playing the post behind it. Scroll to swipe, then open the original on Instagram.</p>
-      <div class="count"><b id="cnum">01</b>/ 05</div>
-    </div>
-    <div class="phone" aria-hidden="true">
-      <div class="screen">
-        <div class="notch"></div>
-        <div class="stories" id="stories"><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l16-8-6 16-3-6z"/></svg></div>
-        <div id="reelset">REELS</div>
-      </div>
-    </div>
-    <div class="rl-right">
-      <div class="swap" id="rinfo"><div class="k" id="rk"></div><h3 id="rh"></h3><p id="rp"></p><a class="proof" id="ra" target="_blank" rel="noopener"></a></div>
-      <div class="ticks" id="ticks"></div>
-    </div>
-  </div>
-</section>
-
 <section class="paper sec" id="work">
-  <div class="wrap">
-    <div class="sechead rv">
-      <h2>Work, filed<br>as tickets<span class="note">admit one</span></h2>
-      <div><p>Four sections, strongest result first in each. Jump to the one you care about.</p><div class="ctrl" style="margin-top:18px"><button id="prev" aria-label="Previous ticket"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 3L5 9l6 6"/></svg></button><button id="next" aria-label="Next ticket"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3l6 6-6 6"/></svg></button></div></div>
+  <div class="hz" id="hz"><div class="hzpin" id="hzpin">
+    <div class="wrap hzhead" id="hzhead">
+      <div class="hztop">
+        <h2>Work, filed <br>as tickets<span class="note">admit one</span></h2>
+        <div class="hzside"><p>Four sections, strongest result first in each. Keep scrolling, or jump to one.</p><div class="ctrl"><button id="prev" aria-label="Previous ticket"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 3L5 9l6 6"/></svg></button><button id="next" aria-label="Next ticket"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3l6 6-6 6"/></svg></button></div></div>
+      </div>
+      <div class="hzbar"><div class="jump" id="jump" role="group" aria-label="Jump to a section"></div><div class="prog" aria-hidden="true"><i id="pfill"></i></div></div>
     </div>
-  </div>
-  <div class="wrap"><div class="jump" id="jump" role="group" aria-label="Jump to a section"></div></div>
-  <div class="track" id="track" tabindex="0" aria-label="Work tickets, scroll sideways">TICKETS</div>
+    <div class="track" id="track" tabindex="0" aria-label="Work tickets, they move sideways as you scroll">TICKETS</div>
+  </div></div>
   <div class="wrap"><article class="kap rv" aria-labelledby="kaph">
     <div class="kduo">
       <a class="kb ksite" href="https://kapila.isroot.in/" target="_blank" rel="noopener" aria-label="Visit the Kapila website">
@@ -641,6 +683,28 @@ a.zoomc{cursor:pointer}
   <div class="marq" aria-hidden="true"><div class="mt">MARQ</div></div>
 </section>
 
+<section class="reels" id="reels" aria-label="Results, shown as reels">
+  <div class="pin">
+    <div class="rl-left">
+      <h2>Every result<br>is a <em>reel.</em></h2>
+      <p>Five results, each playing the post behind it. Scroll to swipe, then open the original on Instagram.</p>
+      <div class="count"><b id="cnum">01</b>/ 05</div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="notch"></div>
+        <div class="stories" id="stories"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l16-8-6 16-3-6z"/></svg></div>
+        <div id="reelset">REELS</div>
+      </div>
+    </div>
+    <div class="rl-right">
+      <div class="swap" id="rinfo"><div class="k" id="rk"></div><h3 id="rh"></h3><p id="rp"></p><a class="proof" id="ra" target="_blank" rel="noopener"></a></div>
+      <div class="ticks" id="ticks"></div>
+    </div>
+  </div>
+</section>
+
 <section class="paper sec" id="recognition">
   <div class="wrap">
     <div class="sechead rv"><h2>The rest of<br>the story</h2><p>Competitions, writing, courses and the skills I work with every week.</p></div>
@@ -710,33 +774,33 @@ document.getElementById('ph').style.backgroundImage = 'url(' + PASS + ')';
 /* ---------- data ---------- */
 const REELS = [
   {big:'254K', small:'views on one fest reel', chip:'257K views today', src:'r-fest.webp', still:'r-fest-s.webp', who:'empyrean_iimj', av:'av-emp.webp', k:'01 · Fest marketing', h:'The reel that filled feeds before the fest', p:'“If they hit all 3 pens, you have to come.” Made with the Empyrean team for IIM Jammu’s annual fest. It peaked at 254K and is still climbing.', url:'https://www.instagram.com/reel/DTvXTqjDGob/', cta:'Watch the reel'},
-  {big:'2K→15K+', small:'followers in one internship', chip:'25.2K followers today', src:'r-ow.webp', still:'r-ow.webp', card:'ow-prof.webp', who:'openwingsfoundation', av:'av-ow.webp', k:'02 · Growth', h:'A nonprofit’s page, grown 7x', p:'Content themes and posting times took Open Wings Foundation from 2K to 15K+ between April and June 2026. It has kept growing since.', url:'https://www.instagram.com/openwingsfoundation/', cta:'See the page'},
+  {big:'2K→15K+', small:'followers in one internship', chip:'Apr – Jun 2026', src:'ow-a.webp', still:'ow-a.webp', zoom:1, who:'openwingsfoundation', av:'av-ow.webp', k:'02 · Growth', h:'A nonprofit’s page, grown 7x', p:'Content themes and posting times took Open Wings Foundation from 2K to 15K+ between April and June 2026.', url:'https://www.instagram.com/openwingsfoundation/', cta:'See the page'},
   {big:'130K', small:'views in 30 days', chip:'Top reel: 21.6K views', src:'r-edc.webp', still:'r-edc-s.webp', who:'edc_iimjammu', av:'edc-pp.webp', k:'03 · Page management', h:'E-Summit, sold one reel at a time', p:'I run EDC IIM Jammu’s Instagram. The page did 130K views in 30 days. The pinned E-Summit 2026 reels stand at 21.6K, 20.8K and 14.4K.', url:'https://www.instagram.com/reel/Dg2mJyGSxeF/', cta:'Watch the top reel'},
   {big:'45.7K', small:'views, and 1st place', chip:'Winner, Ad Makers 2026', src:'r-fev.webp', still:'r-fev-s.webp', who:'darshanvaja911', av:'pp-dv.webp', k:'04 · Advertising', h:'A Fevicol ad that won', p:'Two of us made and acted in it. It took 1st at IIM Jammu’s Ad Makers 2026, then went on to 45.7K views.', url:'https://www.instagram.com/reel/DcyJcfCPtzP/', cta:'Watch the ad'},
   {big:'40K+', small:'monthly organic views', chip:'This reel: 32.6K views', src:'r-cl.webp', still:'r-cl-s.webp', who:'campus.lenss', av:'cl-pp.webp', k:'05 · Campus pages', h:'Two campus pages, no ad spend', p:'I manage @campus.lenss and @iimfolks. This clip of a campus singer did 32.6K views on its own.', url:'https://www.instagram.com/reel/DPS_xGME6Fx/', cta:'Watch the reel'}
 ];
 const TICKETS = [
-  {typ:'Internship', t:'Open Wings Foundation', sub:'Marketing Intern · Summer internship', rows:[['WHEN','Apr – Jun 2026'],['LENGTH','2 months']], pts:['Grew Instagram from <b>2K to 15K+</b> with content themes and posting times.','Raised <b>₹15,111 (100.74% of target)</b> from <b>66 donors</b> across India and Germany.','Analysed 66 donations across 12 payment channels: Google Pay 66.49%, UPI 96.68%.','Built a <b>2-agent, 27-node</b> automation on the Claude API for donor thank-yous, certificates and updates.'], kpi:'15K+', kl:'followers, from 2K', img:'t-ow.webp', pos:'50% 40%', alt:'Open Wings Foundation post marking 20K followers'},
+  {typ:'Internship', t:'Open Wings Foundation', sub:'Marketing Intern · Summer internship', rows:[['WHEN','Apr – Jun 2026'],['LENGTH','2 months']], pts:['Grew Instagram from <b>2K to 15K+</b> with content themes and posting times.','Raised <b>₹15,111 (100.74% of target)</b> from <b>66 donors</b> across India and Germany.','Analysed 66 donations across 12 payment channels: Google Pay 66.49%, UPI 96.68%.','Built a <b>2-agent, 27-node</b> automation on the Claude API for donor thank-yous, certificates and updates.'], kpi:'15K+', kl:'followers, from 2K', trio:['ow-b.webp','ow-a.webp','ow-c.webp'], alt:'Three reels posted on the Open Wings Foundation page between April and June 2026'},
   {typ:'Internship', t:'IMS', sub:'Marketing Intern · “700 Days to CAT”', rows:[['WHEN','Jan – Feb 2024'],['RANK','Top 5 of 50']], pts:['Ranked <b>top 5 of 50 interns</b> on campaign performance.','Drove <b>1,000+ sign-ups</b> and 600+ attendees from college outreach.','Produced and directed 2 reels with <b>41.5K+ organic views</b>; outreach in 8+ colleges.'], kpi:'1,000+', kl:'sign-ups', bars:[['Sign-ups','1,000+',100],['Attendees','600+',60]]},
-  {typ:'Campus role', t:'EDC, IIM Jammu', sub:'Coordinator · PR Head, E-Summit 2026', rows:[['WHEN','MBA, 2025 – 27'],['PAGE','@edc_iimjammu']], pts:['Run EDC’s Instagram (4,000+ followers): <b>130K views in 30 days</b> from Canva creatives and reels.','Led <b>E-Summit 2026</b> sponsorship outreach and closed <b>5 of 50+</b> leads, including ICICI Bank and DST NIDHI.','Secured 3 speakers from Vedanta, Madmix and Udhyam for <b>TEDx IIM Jammu</b>, with DD News coverage.','Helped launch the Youth Parliament: <b>220+ participants</b> across 2 editions.'], kpi:'130K', kl:'views in 30 days', img:'t-tedx.webp', pos:'50% 66%', alt:'TEDx IIM Jammu 2026 poster with its three featured speakers'},
+  {typ:'Campus role', t:'EDC, IIM Jammu', whole:1, sub:'Coordinator · PR Head, E-Summit 2026', rows:[['WHEN','MBA, 2025 – 27'],['PAGE','@edc_iimjammu']], pts:['Run EDC’s Instagram (4,000+ followers): <b>130K views in 30 days</b> from Canva creatives and reels.','Led <b>E-Summit 2026</b> sponsorship outreach and closed <b>5 of 50+</b> leads, including ICICI Bank and DST NIDHI.','Secured 3 speakers from Vedanta, Madmix and Udhyam for <b>TEDx IIM Jammu</b>, with DD News coverage.','Helped launch the Youth Parliament: <b>220+ participants</b> across 2 editions.'], kpi:'130K', kl:'views in 30 days', img:'t-tedx.webp', pos:'50% 66%', alt:'TEDx IIM Jammu 2026 poster with its three featured speakers'},
   {typ:'Campus role', t:'DevFest Jammu', sub:'Google DevFest 2026 · With GDG Jammu', rows:[['WHEN','27 December 2026'],['WHERE','IIM Jammu']], pts:['Led <b>promotions, registrations and social media</b> for the event through EDC.','Handled swag, the student crowd and the junior team on the day.','The day drew about <b>550 participants</b>, with a 4-hour hackathon.'], kpi:'550', kl:'participants at the event', img:'t-devfest.webp', link:'https://www.dailyexcelsior.com/gdg-jammu-organises-devfest-2026-at-iim-jammu-draws-550-participants/', ll:'Read the news report', pos:'50% 50%', alt:'DevFest Jammu entrance gate at IIM Jammu, 27 December 2026'},
   {typ:'Campus role', t:'Empyrean', sub:'Member · IIM Jammu’s annual fest', rows:[['WHEN','MBA, 2025 – 27'],['WORK','Digital + on-ground']], pts:['Fest reels peaked at <b>254K views</b>.','Drove digital and offline marketing for the fest.','Ran on-ground promotional campaigns across campus.'], kpi:'254K', kl:'peak reel views', img:'t-fest.webp', pos:'50% 40%', alt:'Frame from the 254K-view Empyrean reel'},
   {typ:'Competition', p:1, t:'STRAITS 2026', sub:'IIMA Dubai · International crisis-management case', rows:[['RESULT','4th of 4,500+ teams'],['WHEN','2026']], pts:['Finished <b>4th among 4,500+ teams</b> and made the Top 10 finalists.','Built the whole strategy remotely, as a team of three in three cities.'], kpi:'4th', kl:'of 4,500+ teams', img:'t-cert.webp', cert:'STRAITS 2026 certificate', fit:'#fff', pos:'50% 50%', alt:'STRAITS 2026 certificate of achievement in the name of Darshan Vaja'},
-  {typ:'Competition', p:1, t:'Ad Makers 2026', sub:'Vyaparika, IIM Jammu · Brand: Fevicol', rows:[['RESULT','Winner'],['WHEN','September 2026']], pts:['Won <b>1st place</b> with a Fevicol ad made by a team of two.','The ad then reached <b>45.7K views</b> on Instagram.'], kpi:'1st', kl:'place', img:'t-fev.webp', pos:'50% 50%', alt:'Darshan and his teammate in the winning Fevicol ad'},
+  {typ:'Competition', p:1, t:'Ad Makers 2026', whole:1, sub:'Vyaparika, IIM Jammu · Brand: Fevicol', rows:[['RESULT','Winner'],['WHEN','September 2026']], pts:['Won <b>1st place</b> with a Fevicol ad made by a team of two.','The ad then reached <b>45.7K views</b> on Instagram.'], kpi:'1st', kl:'place', img:'t-fev.webp', pos:'50% 50%', alt:'Darshan and his teammate in the winning Fevicol ad'},
   {typ:'Competition', p:1, t:'Chewy Bites', sub:'Cracking Beverage Market · Chival Foods', rows:[['RESULT','Winner'],['WHEN','January 2026']], pts:['Won with a <b>market-entry GTM roadmap</b> for Chival Foods and Beverages.'], kpi:'1st', kl:'place', img:'t-chewy.webp', cert:'Chewy Bites winner certificate', fit:'#e6ecee', pos:'50% 50%', alt:'Certificate of recognition naming Vaja Darshan Hiteshkumar as winner of Cracking Beverage Market: Chewy Bites Edition, dated 15 January 2026'},
   {typ:'Competition', p:1, t:'Bottoms Up 5.0', sub:'Thoucentric · IT & AI Services Strategy', rows:[['RESULT','Finalist'],['WHEN','August – October 2026']], pts:['Cleared <b>2 rounds</b> to reach the final boardroom pitch, as a team of three.','Pitched a <b>$5-6M, 24-month</b> stage-gated plan to scale a B2B banking product.','Presented to industry experts and practice leads.'], kpi:'Finalist', kl:'boardroom round', bars:[['Round 1','Cleared',34],['Round 2','Cleared',67],['Final','Pitched to the panel',100]]},
-  {typ:'Project', p:1, t:'Kapila', sub:'Launching a Kala Namak rice brand online', rows:[['TYPE','Digital marketing, FMCG'],['WHEN','December 2026']], pts:['Built a <b>live brand website</b> for five rice variants, with recipes, sourced facts and a sample form.','Planned the launch on SOSTAC: store buyers on LinkedIn, home cooks on Google.','Created Search, Display, YouTube and LinkedIn ads as previews, on a <b>₹0 budget</b>.'], kpi:'Live', kl:'at kapila.isroot.in', img:'k-packs.webp', link:'https://kapila.isroot.in/', ll:'Open the live site', pos:'50% 50%', alt:'Four Kapila rice packs: Brown, Classic, Royal and Instant'},
+  {typ:'Project', p:1, t:'Kapila', whole:1, sub:'Launching a Kala Namak rice brand online', rows:[['TYPE','Digital marketing, FMCG'],['WHEN','December 2026']], pts:['Built a <b>live brand website</b> for five rice variants, with recipes, sourced facts and a sample form.','Planned the launch on SOSTAC: store buyers on LinkedIn, home cooks on Google.','Created Search, Display, YouTube and LinkedIn ads as previews, on a <b>₹0 budget</b>.'], kpi:'Live', kl:'at kapila.isroot.in', img:'k-packs.webp', link:'https://kapila.isroot.in/', ll:'Open the live site', pos:'50% 50%', alt:'Four Kapila rice packs: Brown, Classic, Royal and Instant'},
   {typ:'Project', p:1, t:'Perceptron', sub:'Forest-fire waste into clean fuel', rows:[['YEAR 1','₹212.5L projected revenue'],['MARGIN','29% EBITDA, 3-year payback']], pts:['<b>Hult Prize finalist</b> at IIM Jammu, February 2026.','A Conquest 2026 venture plan to press fallen pine needles into bio-coal for brick kilns, <b>15 to 20% below</b> coal prices.','Hub-and-spoke model planned around <b>350+ jobs</b>, mostly for women’s self-help groups.'], kpi:'350+', kl:'jobs in the plan', bars:[['Imported coal, per tonne','₹10,000 to 15,000',100],['Our bio-coal, per tonne','₹8,500',57]]},
-  {typ:'Project', p:1, t:'Mateya', sub:'Go-to-market for yerba mate in India', rows:[['TYPE','GTM strategy, beverages'],['RESEARCH','50+ consumers']], pts:['GTM strategy for a yerba mate launch in India’s <b>$300M+</b> alternative drinks market.','Three product tiers: everyday, premium and functional, matched to <b>three buyer personas</b>.','Positioned as fizz-free energy without the crash, against energy drinks and iced teas.'], kpi:'$300M+', kl:'market sized', img:'t-mat.webp', pos:'50% 50%', alt:'Mateya yerba mate cans in peach, lemon and original'}
+  {typ:'Project', p:1, t:'Mateya', whole:1, sub:'Go-to-market for yerba mate in India', rows:[['TYPE','GTM strategy, beverages'],['RESEARCH','50+ consumers']], pts:['GTM strategy for a yerba mate launch in India’s <b>$300M+</b> alternative drinks market.','Three product tiers: everyday, premium and functional, matched to <b>three buyer personas</b>.','Positioned as fizz-free energy without the crash, against energy drinks and iced teas.'], kpi:'$300M+', kl:'market sized', img:'t-mat.webp', pos:'50% 50%', alt:'Mateya yerba mate cans in peach, lemon and original'}
 ];
 const ARROW = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10L10 4M5 4h5v5"/></svg>';
 
 /* ---------- render ---------- */
 const reelset = document.getElementById('reelset');
 const EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>';
-reelset.outerHTML = REELS.map((r,i) => `<div class="reel${i?'':' on'}" data-i="${i}"><img class="foot${r.card?' zoom':''}" src="${RM?r.still:r.src}" alt=""><div class="shade"></div>${r.card?`<img class="prof" src="${r.card}" alt="">`:''}<div class="chipv">${EYE}${r.chip}</div><div class="big${r.big.length>6?' long':''}">${r.big}<small>${r.small}</small></div><div class="who"><i style="background-image:url(${r.av})"></i>${r.who}</div></div>`).join('');
+reelset.outerHTML = REELS.map((r,i) => `<div class="reel${i?'':' on'}" data-i="${i}"><img class="foot${r.card||r.zoom?' zoom':''}" src="${RM?r.still:r.src}" alt=""><div class="shade"></div>${r.card?`<img class="prof" src="${r.card}" alt="">`:''}<div class="chipv">${EYE}${r.chip}</div><div class="big${r.big.length>6?' long':''}">${r.big}<small>${r.small}</small></div><div class="who"><i style="background-image:url(${r.av})"></i>${r.who}</div></div>`).join('');
 document.getElementById('ticks').innerHTML = REELS.map((r,i)=>`<button aria-label="Show reel ${i+1}" data-i="${i}"></button>`).join('');
-document.getElementById('track').innerHTML = TICKETS.map(t => `<article class="tk"><div class="top2"><span class="typ${t.p?' p':''}">${t.typ.toUpperCase()}</span><span>ADMIT ONE</span></div><h3>${t.t}</h3><div class="sub">${t.sub}</div><div class="rows">${t.rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div><ul>${t.pts.map(p=>`<li>${p}</li>`).join('')}</ul>${t.img?`<figure class="ev${t.fit?` fit`:``}" style="${t.fit?`background:${t.fit}`:``}"><img loading="lazy" src="${t.img}" style="object-position:${t.pos}" alt="${t.alt}">${t.cert?`<button type="button" class="zoomc" data-cert="${t.t}" aria-label="Open the ${t.cert}"><span>View certificate</span></button>`:``}${t.link?`<a class="zoomc" href="${t.link}" target="_blank" rel="noopener" draggable="false"><span>${t.ll}</span></a>`:``}</figure>`:t.bars?`<div class="ev viz">${t.bars.map(b=>`<div><span>${b[0]}<b>${b[1]}</b></span><i style="width:${b[2]}%"></i></div>`).join('')}</div>`:t.dots?`<div class="ev viz"><div class="dots">${'<i></i>'.repeat(t.dots)}</div><span>${t.dl}</span></div>`:''}<div class="kpi"><strong>${t.kpi}</strong><span>${t.kl}</span></div></article>`).join('');
+document.getElementById('track').innerHTML = TICKETS.map(t => `<article class="tk"><div class="top2"><span class="typ${t.p?' p':''}">${t.typ.toUpperCase()}</span><span>ADMIT ONE</span></div><h3>${t.t}</h3><div class="sub">${t.sub}</div><div class="rows">${t.rows.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')}</div><ul>${t.pts.map(p=>`<li>${p}</li>`).join('')}</ul>${t.trio?`<figure class="ev trio" role="img" aria-label="${t.alt}">${t.trio.map(s=>`<img src="${s}" alt="">`).join('')}<figcaption>Posted while I interned</figcaption></figure>`:t.img?`<figure class="ev${t.fit?` fit`:``}${t.whole?` whole`:``}" style="${t.fit?`background:${t.fit}`:``}">${t.whole?`<img class="bk" src="${t.img}" alt="">`:``}<img loading="lazy" src="${t.img}" style="object-position:${t.pos}" alt="${t.alt}">${t.cert?`<button type="button" class="zoomc" data-cert="${t.t}" aria-label="Open the ${t.cert}"><span>View certificate</span></button>`:``}${t.link?`<a class="zoomc" href="${t.link}" target="_blank" rel="noopener" draggable="false"><span>${t.ll}</span></a>`:``}</figure>`:t.bars?`<div class="ev viz">${t.bars.map(b=>`<div><span>${b[0]}<b>${b[1]}</b></span><i style="width:${b[2]}%"></i></div>`).join('')}</div>`:t.dots?`<div class="ev viz"><div class="dots">${'<i></i>'.repeat(t.dots)}</div><span>${t.dl}</span></div>`:''}<div class="kpi"><strong>${t.kpi}</strong><span>${t.kl}</span></div></article>`).join('');
 document.querySelectorAll('.pg .h i').forEach(i=>i.innerHTML=ARROW);
 document.querySelector('.marq .mt').innerHTML = ['Brand strategy','Reels','Growth','Go-to-market','Content','Partnerships','Research'].concat(['Brand strategy','Reels','Growth','Go-to-market','Content','Partnerships','Research']).map(s=>`<span>${s}</span>`).join('');
 
@@ -776,18 +840,23 @@ ticks.forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;const tota
 /* ---------- tickets carousel ---------- */
 const track=document.getElementById('track');
 const step=()=>{const c=track.querySelector('.tk');return c?c.getBoundingClientRect().width+22:400};
-document.getElementById('prev').addEventListener('click',()=>track.scrollBy({left:-step(),behavior:'smooth'}));
-document.getElementById('next').addEventListener('click',()=>track.scrollBy({left:step(),behavior:'smooth'}));
-track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();track.scrollBy({left:step(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();track.scrollBy({left:-step(),behavior:'smooth'})}});
+const hz=document.getElementById('hz'),pin=document.getElementById('hzpin'),head=document.getElementById('hzhead'),pfill=document.getElementById('pfill');
+const SPEED=.8; let dist=0;
+const hzTop=()=>hz.getBoundingClientRect().top+scrollY;
+const goX=(x,smooth)=>scrollTo({top:hzTop()+Math.max(0,Math.min(dist,x))*SPEED+1,behavior:smooth&&!RM?'smooth':'instant'});
+const onHz=()=>{const x=Math.max(0,Math.min(dist,-hz.getBoundingClientRect().top/SPEED));track.scrollLeft=x;pfill.style.transform=`scaleX(${dist?x/dist:0})`};
+document.getElementById('prev').addEventListener('click',()=>goX(track.scrollLeft-step(),true));
+document.getElementById('next').addEventListener('click',()=>goX(track.scrollLeft+step(),true));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goX(track.scrollLeft+step(),true)}if(e.key==='ArrowLeft'){e.preventDefault();goX(track.scrollLeft-step(),true)}});
 const cards=[...track.querySelectorAll('.tk')], groups=[['Internship','Internships'],['Campus role','Campus roles'],['Competition','Competitions'],['Project','Projects']];
 const jump=document.getElementById('jump');
 jump.innerHTML=groups.map(g=>`<button type="button" data-g="${g[0]}">${g[1]}<b>${TICKETS.filter(t=>t.typ===g[0]).length}</b></button>`).join('');
 const firstOf=g=>cards[TICKETS.findIndex(t=>t.typ===g)];
 const lead=()=>parseFloat(getComputedStyle(track).paddingLeft);
 let hold=0;
-const mark=g=>jump.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.g===g);b.setAttribute('aria-pressed',b.dataset.g===g)});
-jump.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hold=Date.now()+900;mark(b.dataset.g);track.scrollTo({left:firstOf(b.dataset.g).offsetLeft-track.offsetLeft-lead(),behavior:RM?'auto':'smooth'})});
-track.addEventListener('scroll',()=>{if(Date.now()<hold)return;const x=track.scrollLeft+lead()+60+track.offsetLeft;let i=0;cards.forEach((c,j)=>{if(c.offsetLeft<=x)i=j});mark(TICKETS[i].typ)},{passive:true});
+const mark=g=>jump.querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.g===g);b.setAttribute('aria-pressed',b.dataset.g===g);if(b.dataset.g===g&&jump.scrollWidth>jump.clientWidth)jump.scrollTo({left:b.offsetLeft-jump.offsetLeft-30,behavior:'smooth'})});
+jump.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hold=Date.now()+900;mark(b.dataset.g);goX(firstOf(b.dataset.g).offsetLeft-track.offsetLeft-lead(),true)});
+track.addEventListener('scroll',()=>{if(Date.now()<hold)return;const x=track.scrollLeft+lead()+60+track.offsetLeft;let i=0;cards.forEach((c,j)=>{if(c.offsetLeft<=x)i=j});if(track.scrollLeft>=dist-2)i=cards.length-1;mark(TICKETS[i].typ)},{passive:true});
 mark('Internship');
 const certd=document.getElementById('certd'); let downX=0;
 addEventListener('pointerdown',e=>{downX=e.clientX},true);
@@ -795,11 +864,33 @@ document.addEventListener('click',e=>{const c=e.target.closest('[data-cert]'),ln
   if(ln&&e.detail&&Math.abs(e.clientX-downX)>8){e.preventDefault();return}
   if(c){if(e.detail&&Math.abs(e.clientX-downX)>8)return;const t=TICKETS.find(t=>t.t===c.dataset.cert);const m=document.getElementById('certi');m.src=t.img;m.alt=t.alt;certd.showModal();return}
   if(e.target===certd||e.target.id==='certx')certd.close()});
-// drag to scroll (mouse only)
-let dx=null,sl=0;
-track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dx=e.clientX;sl=track.scrollLeft;track.style.scrollSnapType='none';track.style.cursor='grabbing'});
-addEventListener('pointermove',e=>{if(dx===null)return;track.scrollLeft=sl-(e.clientX-dx)});
-addEventListener('pointerup',()=>{if(dx===null)return;dx=null;track.style.scrollSnapType='';track.style.cursor=''});
+// drag or swipe sideways moves the page, which moves the tickets
+let dx=null;
+track.addEventListener('pointerdown',e=>{dx=e.clientX;if(e.pointerType==='mouse')track.style.cursor='grabbing'});
+addEventListener('pointermove',e=>{if(dx===null)return;const d=dx-e.clientX;dx=e.clientX;if(d)scrollBy({top:d*SPEED,behavior:'instant'})});
+const drop=()=>{dx=null;track.style.cursor=''};addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+// size the cards to the screen, then give the page enough height to travel
+function fit(){
+  const cs=getComputedStyle(track);
+  const room=pin.clientHeight-head.offsetHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-parseFloat(getComputedStyle(pin).paddingTop)-6;
+  track.style.setProperty('--cardh',Math.min(780,Math.max(250,room))+'px');
+  track.style.setProperty('--cardw',innerWidth>=1000?(room<600?'500px':'450px'):'420px');
+  const over=c=>c.scrollHeight>c.clientHeight+1;
+  let k=1; const setK=v=>{k=v;track.style.setProperty('--k',k);cards.forEach(c=>c.classList.remove('noimg'))};
+  setK(1);
+  while(cards.some(over)&&k>.82)setK(k-.03);
+  const drop=()=>cards.forEach(c=>{if(over(c))c.classList.add('noimg')});
+  drop();
+  while(cards.some(over)&&k>.62){setK(k-.03);drop()}
+  dist=Math.max(0,track.scrollWidth-track.clientWidth);
+  hz.style.height=(pin.offsetHeight+dist*SPEED)+'px';
+  onHz();
+}
+let fw=0,fh=0;
+const refit=force=>{if(force||innerWidth!==fw||Math.abs(innerHeight-fh)>110){fw=innerWidth;fh=innerHeight;fit();onReelScroll()}};
+addEventListener('scroll',onHz,{passive:true});addEventListener('resize',()=>refit());
+refit(true);document.fonts&&document.fonts.ready.then(()=>refit(true));addEventListener('load',()=>refit(true));
+track.addEventListener('focusin',e=>{const c=e.target.closest('.tk');if(!c)return;const r=c.getBoundingClientRect();if(r.left<0||r.right>innerWidth)goX(c.offsetLeft-track.offsetLeft-lead())});
 
 /* ---------- lanyard physics ---------- */
 const lan=document.getElementById('lanyard');
